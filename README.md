@@ -4,12 +4,12 @@
 ![Analysis](https://img.shields.io/badge/Analysis-OLS%20%26%20HC3%20Regression-green)
 ![Course](https://img.shields.io/badge/Course-DSA%20210%20Term%20Project-orange)
 
-An empirical analysis of **82.4 hours (209 in-game days)** of personal gameplay data (`stardew_save_data.xml`) testing whether NPC friendship scores are driven primarily by **gift quality** (weighted preference score from $-2$ to $+2$) or **consistent gift volume** (total gifts given).
+An empirical analysis of **82.4 hours (209 in-game days)** of personal gameplay data (`stardew_save_data.xml`) testing whether NPC friendship scores are driven primarily by **gift quality** (weighted preference score from -2 to +2) or **consistent gift volume** (total gifts given).
 
 ---
 
 ## 🎮 Domain Context (For Non-Players)
-* **The Mechanic:** In *Stardew Valley*, players build relationships with **33 villagers**, each having unique preferences (*Loved $= +2$, Liked $= +1$, Neutral $= 0$, Disliked $= -1$, Hate $= -2$*) across gifted items.
+* **The Mechanic:** In *Stardew Valley*, players build relationships with **33 villagers**, each having unique preferences (Loved = +2, Liked = +1, Neutral = 0, Disliked = -1, Hate = -2) across gifted items.
 * **The Research Question:** Under a weekly gift limit (max 2 gifts per villager/week), does giving frequent average gifts yield higher friendship than giving fewer high-value *Loved* gifts?
 * **Key Empirical Finding:** In a multiple regression ($n = 33, R^2 = 0.70$) with HC3 robust standard errors, **gift volume strongly predicts friendship ($\beta = 0.72, p < 0.001$)**, whereas **gift quality shows no statistically significant independent effect ($\beta = 0.21, p = 0.148$)**.
 
@@ -46,7 +46,7 @@ To illustrate the four strategy quadrants (3 villagers per quadrant), the table 
 | <img src="assets/sprites/george.png" width="44"> | **George** | Few Gifts + Negative Quality *(Baseline)* | 5 | -0.40 | **901** |
 | <img src="assets/sprites/maru.png" width="44"> | **Maru** | Few Gifts + Negative Quality *(Baseline)* | 10 | -0.40 | **335** |
 
-> *Showing 12 representative villagers across the four gift-strategy quadrants (3 per quadrant). Full dataset ($n = 33$) is available in [`data/processed/quality.csv`](data/processed/quality.csv).*
+> Showing 12 representative villagers across the four gift-strategy quadrants (3 per quadrant). Full dataset ($n = 33$) is available in [`data/processed/quality.csv`](data/processed/quality.csv).
 
 ---
 
@@ -82,11 +82,11 @@ To illustrate the four strategy quadrants (3 villagers per quadrant), the table 
 
 Run the commands below in your terminal to reproduce all statistical figures from the processed save data:
 
-* `pip install pandas numpy matplotlib seaborn scipy statsmodels`
-* `python src/fig1_volume_vs_points.py --save data/raw/stardew_save_data.xml --outdir assets/figures`
-* `python src/fig2_regression_coefficients.py --save data/raw/stardew_save_data.xml --quality-csv data/processed/quality.csv --outdir assets/figures`
-* `python src/fig3_sensitivity_analysis.py --save data/raw/stardew_save_data.xml --quality-csv data/processed/quality.csv --outdir assets/figures`
-* `python src/fig4_quadrant_matrix.py --save data/raw/stardew_save_data.xml --quality-csv data/processed/quality.csv --outdir assets/figures`
+    pip install pandas numpy matplotlib seaborn scipy statsmodels
+    python src/fig1_volume_vs_points.py --save data/raw/stardew_save_data.xml --outdir assets/figures
+    python src/fig2_regression_coefficients.py --save data/raw/stardew_save_data.xml --quality-csv data/processed/quality.csv --outdir assets/figures
+    python src/fig3_sensitivity_analysis.py --save data/raw/stardew_save_data.xml --quality-csv data/processed/quality.csv --outdir assets/figures
+    python src/fig4_quadrant_matrix.py --save data/raw/stardew_save_data.xml --quality-csv data/processed/quality.csv --outdir assets/figures
 
 ---
 
