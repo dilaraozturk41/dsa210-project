@@ -8,14 +8,14 @@ An empirical analysis of **82.4 hours (209 in-game days)** of personal gameplay 
 
 ---
 
-## <img src="assets/sprites/junimo.png" width="28"> Domain Context (For Non-Players)
+## <img src="assets/sprites/prismatic.png" width="26"> Domain Context (For Non-Players)
 * **The Mechanic:** In *Stardew Valley*, players build relationships with **33 villagers**, each having unique preferences (Loved = +2, Liked = +1, Neutral = 0, Disliked = -1, Hate = -2) across gifted items.
 * **The Research Question:** Under a weekly gift limit (max 2 gifts per villager/week), does giving frequent average gifts yield higher friendship than giving fewer high-value *Loved* gifts?
 * **Key Empirical Finding:** In a multiple regression ($n = 33, R^2 = 0.70$) with HC3 robust standard errors, **gift volume strongly predicts friendship ($\beta = 0.72, p < 0.001$)**, whereas **gift quality shows no statistically significant independent effect ($\beta = 0.21, p = 0.148$)**.
 
 ---
 
-## 📂 Repository Structure
+## <img src="assets/sprites/chest.png" width="26"> Repository Structure
 
 * [`assets/figures/`](assets/figures/) — High-resolution statistical figures (`fig1..fig4`)
 * [`assets/sprites/`](assets/sprites/) — Villager portraits and icons for the case study
@@ -27,7 +27,7 @@ An empirical analysis of **82.4 hours (209 in-game days)** of personal gameplay 
 
 ---
 
-## 🧑‍🌾 Villager Case Studies (12 Representative Characters)
+## <img src="assets/sprites/bouquet.png" width="26"> Villager Case Studies (12 Representative Characters)
 
 To illustrate the four strategy quadrants (3 villagers per quadrant), the table below highlights contrasting gifting approaches directly from the save file:
 
@@ -50,7 +50,7 @@ To illustrate the four strategy quadrants (3 villagers per quadrant), the table 
 
 ---
 
-## <img src="assets/sprites/stardrop.png" width="28"> Statistical Findings & Visuals
+## <img src="assets/sprites/stardrop.png" width="26"> Statistical Findings & Visuals
 
 ### 1. Friendship Points Rise with Gift Volume
 ![Gift Volume vs Friendship Points](assets/figures/fig1_volume_vs_points.png)
@@ -71,14 +71,14 @@ To illustrate the four strategy quadrants (3 villagers per quadrant), the table 
 
 ---
 
-## ⚠️ Limitations & Methodological Notes
+## <img src="assets/sprites/joja.png" width="26"> Limitations & Methodological Notes
 * **Observational Design & Game Mechanics:** Because gifting directly awards friendship points in-game, these findings represent an empirical strategy comparison under real gameplay constraints rather than a causal discovery of hidden rules.
 * **Unobserved Interactions:** Daily conversations (+20 pts), birthday gift multipliers ($8\times$), item star quality (silver/gold/iridium), and quest rewards are not logged with timestamps in the save XML, accounting for the remaining ~30% unexplained variance.
 * **Sample Scope & Ceiling Effect:** Analysis covers $n = 33$ villagers from a single 209-day playthrough, and right-censoring occurs at the 2,749-point game cap.
 
 ---
 
-## 🚀 Reproducibility
+## <img src="assets/sprites/scepter.png" width="26"> Reproducibility
 
 Run the commands below in your terminal to reproduce all statistical figures from the processed save data:
 
