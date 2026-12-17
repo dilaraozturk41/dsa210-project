@@ -1,4 +1,4 @@
-# 🌾 Stardew Valley Friendship Mechanics: Gift Quality vs. Volume
+# <img src="assets/sprites/chicken.png" width="36"> Stardew Valley Friendship Mechanics: Gift Quality vs. Volume
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Analysis](https://img.shields.io/badge/Analysis-OLS%20%26%20HC3%20Regression-green)
@@ -8,7 +8,7 @@ An empirical analysis of **82.4 hours (209 in-game days)** of personal gameplay 
 
 ---
 
-## 🎮 Domain Context (For Non-Players)
+## <img src="assets/sprites/junimo.png" width="28"> Domain Context (For Non-Players)
 * **The Mechanic:** In *Stardew Valley*, players build relationships with **33 villagers**, each having unique preferences (Loved = +2, Liked = +1, Neutral = 0, Disliked = -1, Hate = -2) across gifted items.
 * **The Research Question:** Under a weekly gift limit (max 2 gifts per villager/week), does giving frequent average gifts yield higher friendship than giving fewer high-value *Loved* gifts?
 * **Key Empirical Finding:** In a multiple regression ($n = 33, R^2 = 0.70$) with HC3 robust standard errors, **gift volume strongly predicts friendship ($\beta = 0.72, p < 0.001$)**, whereas **gift quality shows no statistically significant independent effect ($\beta = 0.21, p = 0.148$)**.
@@ -17,12 +17,12 @@ An empirical analysis of **82.4 hours (209 in-game days)** of personal gameplay 
 
 ## 📂 Repository Structure
 
-* `assets/figures/` — High-resolution statistical figures (`fig1..fig4`)
-* `assets/sprites/` — Villager portraits for the 12-character case study
-* `data/raw/` — Unmodified personal XML save file (`stardew_save_data.xml`)
-* `data/processed/` — Parsed CSV tables (`raw_gift_items.csv`, `quality.csv`)
-* `notebooks/` — Exploratory data parsing notebook (`analysis.ipynb`)
-* `src/` — Modular Python scripts for data processing & plotting
+* [`assets/figures/`](assets/figures/) — High-resolution statistical figures (`fig1..fig4`)
+* [`assets/sprites/`](assets/sprites/) — Villager portraits and icons for the case study
+* [`data/raw/`](data/raw/) — Unmodified personal XML save file (`stardew_save_data.xml`)
+* [`data/processed/`](data/processed/) — Parsed CSV tables (`raw_gift_items.csv`, `quality.csv`)
+* [`notebooks/`](notebooks/) — Exploratory data parsing notebook (`analysis.ipynb`)
+* [`src/`](src/) — Modular Python scripts for data processing & plotting
 * `README.md` — Project overview and visual report
 
 ---
@@ -50,7 +50,7 @@ To illustrate the four strategy quadrants (3 villagers per quadrant), the table 
 
 ---
 
-## 📊 Statistical Findings & Visuals
+## <img src="assets/sprites/stardrop.png" width="28"> Statistical Findings & Visuals
 
 ### 1. Friendship Points Rise with Gift Volume
 ![Gift Volume vs Friendship Points](assets/figures/fig1_volume_vs_points.png)
@@ -90,4 +90,4 @@ Run the commands below in your terminal to reproduce all statistical figures fro
 
 ---
 
-*Character portraits courtesy of [Stardew Valley Wiki](https://stardewvalleywiki.com/Stardew_Valley_Wiki) (ConcernedApe).*
+*Character portraits and sprites courtesy of [Stardew Valley Wiki](https://stardewvalleywiki.com/Stardew_Valley_Wiki) (ConcernedApe).*
