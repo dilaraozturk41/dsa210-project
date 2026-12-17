@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/sprites/banner.jpeg" alt="Stardew Valley Friendship Mechanics Banner" width="100%">
+</p>
+
 # <img src="assets/sprites/chicken.png" width="36"> Stardew Valley Friendship Mechanics: Gift Quality vs. Volume
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
